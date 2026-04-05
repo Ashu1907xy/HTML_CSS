@@ -1,0 +1,26 @@
+h1{
+    border: 2px solid rgb(213, 110, 110);
+    width: 75%;
+}
+
+#outer{
+    height: 400px;
+    width:400px;
+    background-color: rgb(28, 121, 85);
+    margin: 50px;
+}
+
+#inner{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(117, 148, 136);
+    margin-left: 10px;
+}
+
+
+
+
+
+
+
+

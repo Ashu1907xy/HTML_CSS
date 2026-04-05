@@ -1,0 +1,114 @@
+#container{
+    height:300px;
+    width: 80%;
+    background-color: azure;
+    margin: 10px auto;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+      
+
+}
+h1{
+    text-align: center;
+}
+
+#container div{
+    height:100px ;
+    width: 100px;
+    color: black;
+    text-align: center;
+    font-size: 1.5em;
+
+}
+
+
+
+
+#container2{
+    height:300px;
+    width: 80%;
+    background-color: azure;
+    margin: 10px auto;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    flex-wrap: wrap-reverse;
+      
+}
+
+#container2 div{
+    height:100px ;
+    width: 300px;
+    color: black;
+    text-align: center;
+    font-size: 1.5em;
+
+}
+
+
+
+#container3{
+    height:300px;
+    width: 80%;
+    background-color: azure;
+    margin: 10px auto;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    align-items: center;
+      
+}
+
+#container3 div{
+    height:50px ;
+    width: 300px;
+    color: black;
+    text-align: center;
+    font-size: 1.5em;
+
+}
+
+
+
+#container4{
+    height:600px;
+    width: 60%;
+    background-color: azure;
+    margin: 10px auto;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    /* flex-wrap: wrap; */
+    /* align-items: center; */
+    align-content: flex-start;
+      
+}
+
+#container4 div{
+    height:100px ;
+    width: 50px;
+    color: black;
+    text-align: center;
+    font-size: 1em;
+
+}
+#org{
+    align-self: flex-start;
+    /* flex-basis: 40px; */
+    /* flex-grow: 2; */
+    flex:2 2 100px;
+}
+
+#blu{
+    /* flex-basis: 500px; */
+    /* flex-grow: 3; */
+    /* min-width: 400px; */
+        flex-grow: 2;
+
+}

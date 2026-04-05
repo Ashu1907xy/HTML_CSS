@@ -1,0 +1,64 @@
+#container{
+    height: 600px;
+    width: 60%;
+    background-color: azure;
+    margin: 10pz auto;
+    border: 2px solid black;
+    display:flex; /*  Default Row*/ 
+    flex-direction: row;
+    justify-content:flex-start;
+    /* flex-wrap: wrap; */
+    align-items: baseline ;
+    align-content: flex-start;
+}
+
+
+#org{
+    align-self: flex-start;
+    /* flex-basis: 50; */
+    /* flex-grow: 1; */
+
+/* flex-shrink: 1; */
+flex:2 2 100px;
+
+}
+#blue{
+    /* flex-basis:400px; */
+    /* flex-grow: 2; */
+    /* max-width: 400px;
+    min-width: 400px; */
+    /* flex-shrink: 1; */
+flex-grow: 2;
+}
+
+h1{
+    text-align: center;
+}
+
+#container div{
+    height: 100px;
+    width: 50px;
+    color: white;
+    text-align: center;
+    /* font-size: 1.5em; */
+}
+/*
+flex shorthand
+
+flex-grow | flex-shrink | flex-basis
+flex: 2 2 100px
+
+flex-grow | flex-basis
+flex:2 100px
+
+flex-grow (inotless)
+flex : 2
+
+flex-basis
+flex:100px
+
+
+
+
+
+*/

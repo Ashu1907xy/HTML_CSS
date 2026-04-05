@@ -1,0 +1,12 @@
+h2{
+    /* color: orange */
+    color: rgb(67, 196, 207);
+}
+button{
+    color: #c11d1d;;
+    background-color: blue;
+}
+p{
+    color: white;
+    background-color: black;
+}

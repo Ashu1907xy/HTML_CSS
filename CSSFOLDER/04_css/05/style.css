@@ -1,0 +1,19 @@
+#first{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    text-align: center;
+    margin:10px;
+    box-shadow:2px 2px 8px black;
+}
+
+#second{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(105, 105, 196);
+    margin: 100px auto;
+    background-image: url("trees.jpg");
+    background-size: cover;
+    text-align: center;
+ 
+}

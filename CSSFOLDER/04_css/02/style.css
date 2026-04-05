@@ -1,0 +1,22 @@
+div{
+    height:200px;
+    width: 200px;
+    background-color: rgb(117, 148, 136);
+    /* transition: 1s; */
+
+    /* transition: 0.5s 0.5s; */
+    
+    transition-duration: 1s;
+    transition-delay:1s ;
+
+
+    /*
+    Transition shorthand
+    property name i duration | timing-function | delay
+    transition: margin-top 2s ease-inout 0.2s;    
+    */
+}
+    div:hover{
+        background-color: aqua;
+        border-radius: 80px;
+    }

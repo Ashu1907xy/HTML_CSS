@@ -1,0 +1,129 @@
+*{
+    font-family: "Courier New";
+}
+
+h3{
+    color: purple;
+}
+
+h1 {
+    color: #b92b27;
+}
+
+#login{
+    color: white;
+    background-color: black;
+}
+
+#signup{
+    color: white;
+    background-color: black;
+}
+
+.upvote{
+    color: white;
+    background-color: green;
+}
+
+
+/* desendent selector */
+
+.post a{
+    color: red;
+    background-color: yellow;
+}
+
+/* nav ul li a{
+    color: hotpink;
+    text-decoration: none;
+} */
+
+/* Or*/
+nav a{
+    color: hotpink;
+    text-decoration: none;
+}
+
+p + h3{
+    color: rgb(207, 76, 29);
+    text-decoration: underline;
+}
+
+.upvote + button{
+    background-color: cornflowerblue;
+    color: darkblue;
+}
+
+div > input{
+    background-color: darksalmon;
+}
+
+input[type="password"]{
+   
+    color: rgb(195, 106, 10);
+} 
+input[type="text"]{
+   
+   color: rgb(118, 18, 176);
+} 
+input[type]{
+    background-color: lightblue;
+}
+
+
+/* 
+#myId p{
+    color: rgb(13, 139, 30);
+} */
+
+div[id="myId"] p{
+    color: #b92b27;
+}
+
+button:hover{
+    background-color: lightgreen;
+    color: rgb(218, 202, 202);
+}
+h3:hover{
+    text-decoration: overline;
+}
+button:active{
+    background-color: hotpink;
+    color: black;
+}
+p:active{
+    color:green;
+    font-weight: bold;
+}
+input[type="radio"]:checked +label{
+    color: red;
+    font-weight: bold;
+}
+div:nth-of-type(1n){
+    background-color: rgb(100, 175, 204);
+}
+
+h1::first-letter{
+    color: rgb(31, 112, 113);
+}
+
+p::first-line{
+    color: red;
+}
+
+
+p::selection{
+    background-color: rgb(152, 148, 11);
+    
+}
+
+h3{
+    background-color: yellow;
+}
+
+h3{
+    background-color: rgb(10, 8, 128);
+}
+.main div{
+    background-color: rgb(207, 76, 29);
+}

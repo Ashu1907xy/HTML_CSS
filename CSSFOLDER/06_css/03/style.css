@@ -1,0 +1,57 @@
+h1{
+    background-color: yellow;
+    border: 2px solid black;
+}
+
+/* @media(width: 400px){
+    h1{
+    background-color: rgb(219, 143, 143);
+    color: white;
+    }
+    div{
+        height: 100px;
+        width: 100px;
+        background-color: blue;
+    }
+}
+
+
+
+
+@media(min-width: 700px){
+    h1{
+    background-color: rgb(162, 211, 48);
+    color: white;
+    }
+    div{
+        height: 100px;
+        width: 100px;
+        background-color: rgb(36, 218, 224);
+    }
+}
+
+
+
+
+
+@media(min-width: 700px) and(max-width:300px) {
+    h1{
+    background-color: rgb(156, 33, 86);
+    color: rgb(19, 208, 204);
+    }
+    div{
+        height: 100px;
+        width: 100px;
+        background-color: rgb(151, 90, 15);
+    }
+} */
+
+
+@media(orientation: landscape){
+    h1{
+        background-color: aqua;
+        color: brown;
+    }
+}
+
+

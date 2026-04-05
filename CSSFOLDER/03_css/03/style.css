@@ -1,0 +1,12 @@
+h2 {
+    display: inline;
+    background-color: lightblue;
+}
+
+span{
+    display: inline;
+    background-color: rgb(229, 117, 160);
+    border: 2px solid black;
+    padding: 50px;  /* L-R */
+    margin:20px;    /* L-R */
+}

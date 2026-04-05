@@ -1,0 +1,33 @@
+.box{
+    height:100px;
+    width: 300px;
+    background-color: rgb(221, 88, 110);
+
+    /* animation-name: fontAnimation , colorAnimation , widthAnimate;
+    animation-duration: 3s;
+    animation-timing-function: ease-in;
+    animation-delay: 0;
+    animation-iteration-count: infinite;
+    animation-direction: normal; */
+
+    animation:  colorAnimation  3s ease-in 0s 3 normal;
+
+
+
+}
+
+@keyframes fontAnimation {
+    from {font-size:20px;}
+    to {font-size: 40px;}
+}
+
+@keyframes colorAnimation {
+    0% {background-color:rgb(94, 24, 192);}
+    50% {background-color:rgb(220, 132, 17);}
+    100%{background-color: rgb(183, 232, 130);}
+}
+
+@keyframes widthAnimate {
+    from{width: 10px;}
+    to{width: 400px;}
+}
